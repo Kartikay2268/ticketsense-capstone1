@@ -4,7 +4,7 @@
 
 TicketSense reads a customer message, labels its intent, resolves routine order tickets with a tool-using agent, and checks every reply against the order records before it is sent. When anything is uncertain, a person takes over.
 
-**Live API:** _link added after deployment_
+**Live API:** [https://ticketsense-capstone1-m3gx.onrender.com/docs](https://ticketsense-capstone1-m3gx.onrender.com/docs) (free server: the first request after a quiet spell can take about a minute)
 
 ## Results
 
